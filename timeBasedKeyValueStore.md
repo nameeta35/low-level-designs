@@ -87,8 +87,3 @@ For a defined key capacity:
 - Perform eviction in batches in the background.
 - Keep bulk cleanup off the request path to minimize request latency impact.
 
-## Topics for Further Study
-
-- Differences between `ReentrantLock` and `synchronized`.
-- Handling late-arriving events.
-- Internals of `LinkedHashMap`.
